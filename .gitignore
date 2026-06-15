@@ -4,7 +4,6 @@ __pycache__/
 *.egg-info/
 .venv/
 venv/
-.env
 
 # --- Repo policy: track .py + .json only ---
 # CSV datasets, model weights, plots, and PDFs are generated locally.
@@ -25,7 +24,6 @@ venv/
 *.gif
 
 # IDE
-.vscode/
 .idea/
 
 # Local backups
@@ -35,3 +33,6 @@ _local_backup/
 temp_auto_push.bat
 temp_interactive_push.bat
 branch_structure.json
+.gitignore
+config.bat
+node_modules

@@ -435,6 +435,8 @@ print("  Saved: ablation_plot1_overall.png")
 
 # --- Plot 2: Per-class F1 heatmap ---
 import seaborn as sns
+import utils.transport
+import utils.session
 f1_matrix = pd.DataFrame(
     {r['tag']: [r['per_class_f1'][cls] for cls in class_names]
      for r in ablation_results},
